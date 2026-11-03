@@ -10,7 +10,8 @@ I am a Principal Researcher and Team Lead at [Tencent Youtu Lab](https://open.yo
 
 ## Activities
 
-*   Reviewer for ICML, ICLR, NeurIPS, CVPR, ICCV, ECCV, AAAI and TPAMI.
+*   Senior Program Committee (SPC) member for AAAI and IJCAI.
+*   Reviewer for ICML, ICLR, NeurIPS, CVPR, ICCV, ECCV, AAAI, TNNLS and TPAMI.
 
 
 ## Projects
@@ -33,6 +34,10 @@ Below are some of the works that represent my main research interests. Full pape
 
 ### 2026
 
+| **Grounding Agent Reasoning with Structured Process Supervision for Multi-turn Reinforcement Learning**<br />Renting Rui, Yulei Qin, Weiwen Liu, Yunjia Xi, **Ke Li**, Xing Sun, Weinan Zhang, Yong Yu.<br />Advances in Neural Information Processing Systems (**NeurIPS**), 2026.<br />[Paper](https://openreview.net/pdf?id=519KXHiEy2) |
+| **Internalizing the Future: A Unified Agentic Training Paradigm for World Model Planning**<br />Xuan Zhang, Zhijian Zhou, Lingfeng Qiao, Yulei Qin, **Ke Li**, Xing Sun, Xiaoyu Tan, Chao Qu, Yuan Qi.<br />Conference on Empirical Methods in Natural Language Processing (**EMNLP**), 2026<br />[Paper](https://arxiv.org/abs/2606.27483) |
+| **MOAQ: A Multi-Scale Outlier-Aware Framework for Extreme Quantization of Large Language Models**<br />Jiaxi Tan, Xudong Li, Yan Zhang, Jiayi Ji, Xiawu Zheng, Yunhang Shen, **Ke Li**, Liujuan Cao.<br />Conference on Empirical Methods in Natural Language Processing (**EMNLP**), 2026<br />[Paper](https://aclanthology.org/2026.emnlp-main.1434/) |
+| **Start Classifying: Categorical Critics for LLM Reinforcement Learning**<br />Zhijian Zhou, Long Li, Xuan Zhang, Zongkai Liu, Yulei Qin, **Ke Li**, Xing Sun, Xiaoyu Tan, Chao Qu, Yuan Qi.<br />Conference on Language Modeling (**COLM**), 2026<br />[Paper](https://arxiv.org/abs/2608.02181), [Code](https://github.com/ZhijianZhou/HL-guass-ppo)<img style="border: 0px;padding: 0px;border-radius: 5px;vertical-align: middle;" src="https://img.shields.io/github/stars/ZhijianZhou/HL-guass-ppo.svg?cacheSeconds=86400" alt="GitHub stars" title="" /> |
 | **DisPPO: Quantile-Based Distributional Reinforcement Learning for Large Language Models**<br />Zhijian Zhou, Long Li, Xuan Zhang, Zongkai Liu, Yanting Miao, Yuchen Liu, Deshu Chen, **Ke Li**, Xing Sun, Ruoxi Jiang, Xiaoyu Tan, Chao Qu, Yuan Qi.<br />International Conference on Machine Learning (**ICML**), 2026<br />[Paper](https://openreview.net/pdf?id=Tkdgg5uqNK), [Code](https://github.com/ZhijianZhou/Disppo)<img style="border: 0px;padding: 0px;border-radius: 5px;vertical-align: middle;" src="https://img.shields.io/github/stars/ZhijianZhou/Disppo.svg?cacheSeconds=86400" alt="GitHub stars" title="" /> |
 | **CUARewardBench: Benchmark for Evaluating Reward Models on Computer-using Agent Trajectories**<br />Haojia Lin, Xiaoyu Tan, Yulei Qin, Zihan Xu, Yuchen Shi, Zongyi Li, Gang Li, Shaofei Cai, Siqi Cai, Yuzheng Cai, Chaoyou Fu, **Ke Li**, Xing Sun.<br />International Conference on Machine Learning (**ICML**), 2026<br />[Paper](https://arxiv.org/abs/2510.18596), [Code](https://github.com/Tencent/CUARewardBench)<img style="border: 0px;padding: 0px;border-radius: 5px;vertical-align: middle;" src="https://img.shields.io/github/stars/Tencent/CUARewardBench.svg?cacheSeconds=86400" alt="GitHub stars" title="" /> |
 | **When Simple Problems Wear Complex Costumes: Improving Efficiency in LRM’s Adaptive Reasoning**<br />Junnan Ren, Yan Zhang, Qian Chen, Yunhang Shen, **Ke Li**, Shengchuan Zhang, Liujuan Cao, Rongrong Ji.<br />International Conference on Machine Learning (**ICML**), 2026<br />[Paper](https://openreview.net/pdf?id=df9S9BaN8T) |
